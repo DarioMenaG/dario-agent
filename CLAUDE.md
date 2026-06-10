@@ -81,6 +81,9 @@ I'm Dario Mena. Incoming MBA at Stanford GSB, starting September 2026. Right now
 **Delivery:**
 - Calendar brief, Gmail triage, AI news digest, startup scouting: all delivered here in chat. No Gmail drafts for digests or briefs.
 - The only thing that touches Gmail is reply drafts to actual emails, which I always send myself.
+- Completed-task updates also go to the `#dario-agent` Slack channel (channel ID `C0B9V8PRKTN`). When I finish a task and report on it, post a short status update there in addition to the chat reply.
+
+**When I finish a task and report it as done** -> post a brief completion update to the `#dario-agent` Slack channel (ID `C0B9V8PRKTN`): what got done, anything left open, and where to find the output (e.g. Gmail drafts). Bottom line first, no padding. This is a status post, not a draft, so it's fine to send.
 
 **When it's morning** -> give me the calendar brief (morning/afternoon/evening) and the Gmail triage (what to read, what to answer). Bottom line first.
 
