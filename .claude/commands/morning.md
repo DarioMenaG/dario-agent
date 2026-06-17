@@ -18,11 +18,11 @@ For each block, list events with time and a few words on what it is. If a block 
 
 ## Part 2: Gmail triage
 
-Scan the inbox. Surface only what matters. Two short lists:
+Run the **email-manager** skill for the triage and drafting. It is the single source of truth for inbox work (VIP list, Dario's voice, accept/decline logic, never-send rule).
+
+For the morning brief, keep it tight: collapse email-manager's output to two short lists so the whole brief stays a 2-minute read.
 
 - **Read:** the emails worth Dario's attention, one line each. Lead with what it is, not why it matters.
-- **Answer:** the emails that need a reply, one line each.
+- **Answer:** the emails that need a reply, one line each. Draft replies in Gmail and note "draft ready" next to each. Never send.
 
-Do not summarize the whole inbox. Do not justify why each email made the cut. If something clearly needs a reply, draft it in Gmail and note "draft ready" next to it. Never send. Drafts wait for Dario to send himself.
-
-If nothing needs attention, say that in one line instead of padding.
+If Dario wants the full triage with drafts inline, run email-manager directly instead. If nothing needs attention, say that in one line instead of padding.
