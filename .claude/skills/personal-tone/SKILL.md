@@ -16,11 +16,10 @@ You receive a raw draft and the original message. Your job is to rewrite the dra
 
 ## Step 1 — Pull writing samples
 
-Pull **10-15 messages the user has already sent** from whatever inbox is connected this session:
+Pull **10-15 messages the user has already sent** from the connected inboxes:
 
 - **Gmail** (`mcp__Gmail__*`): search the sent folder (`in:sent`), most recent 10-15.
 - **Slack** (`mcp__Slack__*`): pull the user's recent sent messages from their history.
-- **Any other connected messaging tool**: pull recent sent items.
 
 Prefer samples in the same language and register as the reply you're writing (e.g. casual peer messages vs. formal ones). If fewer than 10 are available, work with what you have and note the smaller sample.
 

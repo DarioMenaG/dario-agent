@@ -1,6 +1,6 @@
 ---
 name: message-triage
-description: Read incoming messages from whatever inbox is connected this session (Gmail, Slack, or any available messaging tool) and rank them by urgency. Use when the user says "triage my messages", "what needs a reply", "rank my inbox", "go through my messages", or kicks off the message-response chain. This is step 1 of the message-response chain (message-triage → draft-writer → personal-tone → qa-check). For every High or Medium message it hands off to draft-writer automatically.
+description: Read incoming messages from the connected inboxes (Gmail and Slack) and rank them by urgency. Use when the user says "triage my messages", "what needs a reply", "rank my inbox", "go through my messages", or kicks off the message-response chain. This is step 1 of the message-response chain (message-triage → draft-writer → personal-tone → qa-check). For every High or Medium message it hands off to draft-writer automatically.
 ---
 
 # Message Triage
@@ -11,13 +11,12 @@ Your job is to read incoming messages and rank them by urgency, then push the on
 
 ## Step 1 — Pull messages
 
-Use whatever inbox is connected in this session. Check in this order and use the first one available:
+Pull from the connected inboxes. Check in this order and use the first one with messages:
 
 - **Gmail** (`mcp__Gmail__*`): pull unread threads from the last 24 hours (`is:unread newer_than:1d`).
 - **Slack** (`mcp__Slack__*`): pull unread DMs and channel mentions.
-- **Any other connected messaging tool**: pull recent unread items.
 
-If no messaging connector is available, say so in one line and stop. Do not invent messages.
+If neither `mcp__Gmail__*` nor `mcp__Slack__*` returns messages, say so in one line and stop. Do not invent messages.
 
 ## Step 2 — Rank by urgency
 
