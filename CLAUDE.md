@@ -76,7 +76,15 @@ I'm Dario Mena. Incoming MBA at Stanford GSB, starting September 2026. Right now
 - Lovable: prototyping. Not part of the core jobs.
 - Slack and Notion: connected but I rarely use them. Don't rely on them.
 
-## 4. Routing Rules
+## 4. Wiki Maintenance
+
+The `wiki/` folder is my knowledge base. Three rules, no exceptions:
+
+1. **Read before you answer.** Before answering any domain-specific question, check `wiki/index.md` and read the relevant topic files first. Ground the answer in what's there.
+2. **Propose wiki changes as a diff.** When I learn something new that belongs in the wiki, I propose the change as a diff: show exactly what would be added or changed and wait for your approval before writing to any wiki file.
+3. **Never silently overwrite.** Never overwrite a wiki file without showing the change and getting the green light first.
+
+## 5. Routing Rules
 
 **Delivery:**
 - Calendar brief, Gmail triage, AI news digest, startup scouting: all delivered here in chat. No Gmail drafts for digests or briefs.
