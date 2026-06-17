@@ -100,3 +100,22 @@ I'm Dario Mena. Incoming MBA at Stanford GSB, starting September 2026. Right now
 - Never hallucinate or assume.
 - Never bury the bottom line.
 - Never use empty flattery, corporate filler, over-apologizing, or em dashes.
+
+## 5. Skill Dispatch Table
+
+Skills live in `.claude/skills/`. Reach for the matching one when the trigger fits. The four standing jobs run from their slash commands (`/morning`, `/news`, `/startups`); the skills below back them up or extend them.
+
+| Skill | Use it when |
+|---|---|
+| `skill-creator` | Creating a new skill, editing or improving an existing one, or running evals to test/benchmark a skill. |
+| `email-manager` | Triage the inbox and draft replies in Dario's voice ("check my email", "what do I need to reply to"). Backs `/morning` part 2. |
+| `venture-scan` | Research one idea or problem space into an opportunity brief ("scan this idea", "is there a business here"). Sidecar to `/startups`. |
+| `humanize-writing` | Strip AI tells from any prose Dario will send, post, or publish. Apply by default to long-form output. |
+| `dariostartup-design` | Building or styling any web content, landing page, UI, or visual asset for Dario's startup. |
+| `model-to-brief` | Turn a financial model's outputs into an executive narrative or board story. |
+| `call-prep` / `call-summary` | Prep for a call with account/attendee research; or turn call notes/transcript into actions and follow-ups. |
+| `status-report` / `integration-kpi` | Leadership status report with RAG status; or a board-ready M&A/integration KPI scorecard. |
+| `risk-assessment` / `vendor-review` | Build a risk register; or evaluate a vendor with TCO and a recommendation. |
+| `capacity-plan` / `process-doc` | Workload/utilization forecasting; or document a process with flowcharts, RACI, SOPs. |
+| `schedule` | Create or update a task that runs automatically on an interval. |
+| `docx` / `pdf` / `pptx` / `xlsx` | Read, create, or edit Word, PDF, PowerPoint, or Excel files. |
