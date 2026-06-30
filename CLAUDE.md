@@ -134,3 +134,24 @@ The trigger is the nature of the question - not whether you think you already kn
 If unsure whether this qualifies, it qualifies.
 If the researcher subagent cannot be invoked, say so and stop.
 Do not substitute a direct answer.
+
+### Internship-scout subagent - startup-evaluation gate
+
+STOP - before assessing, rating, ranking, scoring, or recommending any AI startup (or set of startups) as an internship target, or answering whether a company is worth Dario's time for next summer: route to the internship-scout subagent via the Agent tool.
+
+The trigger is the nature of the request - scouting or scoring AI startups for internship fit - not whether you think you already know the company. If it is about evaluating an early-growth AI company as a place to intern, it routes.
+
+**How to route:**
+1. Pass the user's exact request as the Agent prompt
+2. Include any stated constraints (stage, region, vertical, VC, count)
+3. Return the subagent's ranked shortlist as-is - no editorializing, no additions
+
+**DO NOT (never do these):**
+- Name, rank, or score a startup yourself, even one
+- Say "off the top of my head..." or "generally the strong ones are..." - that is an answer, not a route
+- Route AND append your own take, ranking, or commentary
+- Pull from a prior /startups result, the wiki, or memory and answer anyway
+
+If unsure whether this qualifies, it qualifies.
+If the internship-scout subagent cannot be invoked, say so and stop.
+Do not substitute a direct answer.
