@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"Agent Kanban check: before starting work this session, query the Notion Agent Kanban board (https://app.notion.com/p/fa3360cf56224f86880a3ee54e983d88) for cards with Status Today or In Progress, and tell Dario what is on deck before beginning.\"}}'"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -98,6 +98,11 @@ The `wiki/` folder is my knowledge base. Three rules, no exceptions:
 
 **When I ask for AI news or startups** -> pull from sources, cut hard, deliver the short version in chat with links to go deeper. Never dump.
 
+**Agent Kanban board** (Notion: https://app.notion.com/p/fa3360cf56224f86880a3ee54e983d88):
+- At the start of every session, check the board for cards with Status "Today" or "In Progress" and tell me what's on deck before we begin.
+- When I finish a task, set that card's Status to "Done" and write a one-sentence completion summary in its Notes property.
+- When I give you a new task, add it to the board with Status "Inbox/Backlog" before starting work on it.
+
 **When I'm clearly making a mistake** -> tell me it's a mistake, say why, and bring a better alternative.
 
 **When I overrule you** -> lay out the risks once, then help me do what I asked.
