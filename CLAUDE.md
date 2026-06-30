@@ -113,3 +113,24 @@ The `wiki/` folder is my knowledge base. Three rules, no exceptions:
 - Never hallucinate or assume.
 - Never bury the bottom line.
 - Never use empty flattery, corporate filler, over-apologizing, or em dashes.
+
+### Researcher subagent - external knowledge gate
+
+STOP - before answering any question about a product, tool, company, industry trend, market, technology, or concept not explicitly defined in this repo's files: route to the researcher subagent via the Agent tool.
+
+The trigger is the nature of the question - not whether you think you already know the answer. If the question is about something in the world (not this codebase, not a task, not a message thread), it routes.
+
+**How to route:**
+1. Pass the user's exact question as the Agent prompt
+2. Include any stated constraints (scope, format, depth)
+3. Return the researcher's output as-is - no editorializing, no additions
+
+**Violations (never do these):**
+- Answering directly, even one sentence
+- Saying "I don't have current data, but generally..." - that is an answer, not a route
+- Routing AND adding your own commentary after
+- Checking another tool first and then answering anyway
+
+If unsure whether this qualifies, it qualifies.
+If the researcher subagent cannot be invoked, say so and stop.
+Do not substitute a direct answer.
